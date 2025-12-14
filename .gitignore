@@ -1,0 +1,6 @@
+# 忽略測試用的圖片資料夾
+input/
+
+# Windows 系統檔案
+Thumbs.db
+Desktop.ini
