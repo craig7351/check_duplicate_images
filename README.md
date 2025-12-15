@@ -9,6 +9,31 @@
 - ✅ 執行移動前需使用者確認 (輸入 Y)
 - 📁 自動建立 `duplicates` 資料夾存放重複檔案
 
+## 🚀 首次執行設定
+
+從 GitHub 下載後，**第一次執行前**需要進行以下設定：
+
+### 步驟 1：解除封鎖檔案
+
+Windows 會將從網路下載的檔案標記為「封鎖」，需要手動解除：
+
+1. 對 `Check-Duplicates.ps1` 點**右鍵** → 選擇「**內容**」
+2. 在視窗底部找到「安全性」區塊
+3. 勾選「**解除封鎖**」
+4. 點「**確定**」
+
+### 步驟 2：設定 PowerShell 執行原則
+
+開啟 **PowerShell**，執行以下命令（只需執行一次）：
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
+```
+
+> **說明**：此命令允許執行本機腳本，同時保持安全防護。設定只影響你的使用者帳戶。
+
+---
+
 ## 📋 使用方式
 
 ### 方法一：右鍵執行
@@ -18,7 +43,7 @@
 
 ### 方法二：終端機執行
 ```powershell
-cd c:\0_CODE\check_duplicate_images
+cd "你的專案資料夾路徑"
 .\Check-Duplicates.ps1
 ```
 
